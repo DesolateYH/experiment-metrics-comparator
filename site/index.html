@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Compare paired baseline and candidate scores by observation ID before writing an experiment summary."><title>Experiment Metrics Comparator</title>
+<link rel="stylesheet" href="./style.css"><script type="module" src="./app.js"></script></head>
+<body><main><header><p class="eyebrow">Research review</p><h1>Compare the same observations.</h1><p>Compare paired baseline and candidate scores by observation ID before writing an experiment summary.</p></header>
+<div class="grid"><section class="panel editor"><h2>Paired observations</h2><label for="field-0">Baseline observations</label><textarea id="field-0" rows="6" maxlength="24000" aria-describedby="help-0"></textarea><p class="help" id="help-0">One observation per line: ID | Score. Use the same unit in both inputs.</p><label for="field-1">Candidate observations</label><textarea id="field-1" rows="6" maxlength="24000" aria-describedby="help-1"></textarea><p class="help" id="help-1">Use the same record IDs. Mismatched lists are rejected instead of silently dropping rows.</p>
+<div class="actions"><button id="run">Compare observations</button><button id="sample" class="secondary">Load example</button></div></section>
+<section class="panel"><h2>Comparison report</h2><pre id="output">Load the example or enter your own material.</pre>
+<button id="export" disabled>Download Markdown</button></section></div>
+<p role="status" id="status"></p>
+<footer><label><input id="show-credit" type="checkbox" checked> Show template credit</label>
+<a id="credit" href="https://github.com/skdas20/experiment-metrics-comparator">Built with experiment-metrics-comparator by skdas20</a></footer>
+</main></body></html>

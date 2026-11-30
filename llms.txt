@@ -1,0 +1,8 @@
+# Experiment Metrics Comparator
+
+> Compare paired baseline and candidate scores by observation ID before writing an experiment summary.
+
+- [Demo](https://skdas20.github.io/experiment-metrics-comparator/)
+- [Source and setup](https://github.com/skdas20/experiment-metrics-comparator)
+
+Static browser tool. Node.js 24 builds and tests the site. MIT license.
